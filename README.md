@@ -1,0 +1,92 @@
+# Ovie Ohwoka — Portfolio
+
+A dependency-free, data-driven academic portfolio designed for GitHub Pages.
+The visual structure is inspired by Benedict Quartey's compact portfolio while
+the content, code, and responsive behavior are original.
+
+## Updating the website
+
+Routine content changes happen in one file:
+
+```text
+data/content.js
+```
+
+That file contains the biography, updates, projects, technical writing, and
+experience. Each section includes comments showing how to add another entry.
+Empty arrays are automatically hidden from the finished website.
+
+For a complete walkthrough and a copy-and-paste project template, see
+[`EDITING_GUIDE.md`](EDITING_GUIDE.md).
+
+Images and documents belong in these directories:
+
+```text
+assets/images/profile/     Profile photographs
+assets/images/research/    Project and research thumbnails
+assets/documents/cv/       CV or résumé files
+assets/documents/papers/   Papers, posters, and related files
+```
+
+## Previewing locally
+
+The site has no build step. Open `index.html` directly, or run a local static
+server from this directory:
+
+```powershell
+python -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
+
+## Publishing on GitHub Pages
+
+This project is connected to:
+
+```text
+https://github.com/bugindacodeQ/My_Portfolio_Site
+```
+
+Its GitHub Pages address is:
+
+```text
+https://bugindacodeq.github.io/My_Portfolio_Site/
+```
+
+To publish future changes:
+
+```powershell
+git add .
+git commit -m "Describe the portfolio update"
+git push origin main
+```
+
+The repository's Pages source should be **Deploy from a branch**, using the
+`main` branch and `/ (root)` directory.
+
+Future edits committed to `main` will be published automatically.
+
+## Structure
+
+```text
+My_Portfolio_Website/
+├── index.html
+├── css/
+│   ├── styles.css
+│   └── responsive.css
+├── js/
+│   └── main.js
+├── data/
+│   └── content.js
+├── assets/
+│   ├── images/
+│   │   ├── profile/
+│   │   ├── research/
+│   │   └── ui/
+│   └── documents/
+│       ├── cv/
+│       └── papers/
+├── .gitignore
+├── .nojekyll
+└── README.md
+```
