@@ -1,4 +1,4 @@
-﻿@media (max-width: 960px) {
+@media (max-width: 960px) {
   .primary-nav a { padding-inline: 9px; font-size: 10px; }
   .hero-inner { gap: 40px; }
   .profile-content h1 { font-size: clamp(48px, 6vw, 70px); }

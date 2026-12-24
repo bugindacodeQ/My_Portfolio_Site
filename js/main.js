@@ -1,4 +1,4 @@
-﻿(() => {
+(() => {
   "use strict";
 
   const content = window.PORTFOLIO_CONTENT;
@@ -144,7 +144,7 @@
       summary.append(summaryLabel, document.createTextNode(project.summary));
 
       technologies.className = "project-technologies";
-      technologies.textContent = project.technologies.join(" Â· ");
+      technologies.textContent = project.technologies.join(" · ");
 
       copy.append(title, authors, meta, links, summary, technologies);
       article.append(imageLink, copy);
