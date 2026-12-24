@@ -247,10 +247,15 @@
       if (event.key === "Escape") closeMenu();
     });
     window.addEventListener("resize", () => {
-      if (window.innerWidth > 700) closeMenu();
+      if (window.innerWidth > 720) closeMenu();
     });
 
-    const updateHeader = () => header.classList.toggle("is-scrolled", window.scrollY > 8);
+    const updateHeader = () => {
+      header.classList.toggle("is-scrolled", window.scrollY > 8);
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = maxScroll > 0 ? Math.min(1, window.scrollY / maxScroll) : 0;
+      select("[data-scroll-progress]").style.transform = `scaleX(${progress})`;
+    };
     window.addEventListener("scroll", updateHeader, { passive: true });
     updateHeader();
 

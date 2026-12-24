@@ -1,8 +1,7 @@
 # Ovie Ohwoka — Portfolio
 
 A dependency-free, data-driven academic portfolio designed for GitHub Pages.
-The visual structure is inspired by Benedict Quartey's compact portfolio while
-the content, code, and responsive behavior are original.
+The current visual design takes inspiration from Bunmi Akinremi's journey-themed portfolio, while the content, code, and responsive behavior are tailored to Ovie's work.
 
 ## Updating the website
 
