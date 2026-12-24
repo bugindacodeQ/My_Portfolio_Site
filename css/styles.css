@@ -118,3 +118,12 @@ h1, h2, h3 { font-weight: 800; letter-spacing: -.04em; line-height: 1.08; }
 .footer-shell { width: min(100%, var(--max)); margin: auto; display: flex; justify-content: space-between; gap: 20px; font-size: 12px; }
 .footer-shell p { margin: 0; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .marquee-track { animation: none; } *, *::before, *::after { transition-duration: .01ms !important; } }
+
+.certifications-section { background: var(--lavender); --next: var(--mint); }
+.certifications-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.certification-item { min-height: 170px; padding: 24px; border: 2px solid var(--ink); border-radius: 20px; background: white; box-shadow: 6px 6px 0 var(--ink); }
+.certification-issuer { margin: 0 0 14px; color: var(--teal-dark); font-size: 12px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+.certification-item h3 { margin: 0; font-size: clamp(18px, 2vw, 24px); line-height: 1.2; }
+.certification-date { margin: 12px 0 0; color: var(--muted); font-size: 13px; font-weight: 600; }
+.credential-source { margin: 30px 0 0; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+.credential-source a { text-underline-offset: 4px; }
