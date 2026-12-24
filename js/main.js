@@ -1,4 +1,4 @@
-(() => {
+﻿(() => {
   "use strict";
 
   const content = window.PORTFOLIO_CONTENT;
@@ -144,7 +144,7 @@
       summary.append(summaryLabel, document.createTextNode(project.summary));
 
       technologies.className = "project-technologies";
-      technologies.textContent = project.technologies.join(" · ");
+      technologies.textContent = project.technologies.join(" Â· ");
 
       copy.append(title, authors, meta, links, summary, technologies);
       article.append(imageLink, copy);
@@ -247,10 +247,15 @@
       if (event.key === "Escape") closeMenu();
     });
     window.addEventListener("resize", () => {
-      if (window.innerWidth > 700) closeMenu();
+      if (window.innerWidth > 720) closeMenu();
     });
 
-    const updateHeader = () => header.classList.toggle("is-scrolled", window.scrollY > 8);
+    const updateHeader = () => {
+      header.classList.toggle("is-scrolled", window.scrollY > 8);
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = maxScroll > 0 ? Math.min(1, window.scrollY / maxScroll) : 0;
+      select("[data-scroll-progress]").style.transform = `scaleX(${progress})`;
+    };
     window.addEventListener("scroll", updateHeader, { passive: true });
     updateHeader();
 

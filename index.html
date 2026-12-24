@@ -1,129 +1,127 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Ovie Ohwoka — physicist, research laboratory assistant, and AI/ML practitioner."
-    />
-    <meta name="theme-color" content="#ffffff" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Ovie Ohwoka — Portfolio" />
-    <meta
-      property="og:description"
-      content="Physics, scientific computing, AI research, and teaching."
-    />
-    <meta property="og:image" content="assets/images/profile/ovie-ohwoka.jpg" />
-    <title>Ovie Ohwoka — Portfolio</title>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ovie Ohwoka — physicist, research laboratory assistant, and AI/ML practitioner." />
+  <meta name="theme-color" content="#bdf0e6" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ovie Ohwoka — Portfolio" />
+  <meta property="og:description" content="Physics, scientific computing, AI research, and teaching." />
+  <meta property="og:image" content="assets/images/profile/ovie-ohwoka.jpg" />
+  <title>Ovie Ohwoka — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/images/ui/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script src="data/content.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header" data-site-header>
+    <div class="nav-shell">
+      <a class="mobile-brand" href="#home" aria-label="Ovie Ohwoka, home">Ovie Ohwoka<span class="brand-dot">.</span></a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation" data-menu-button><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary" data-primary-nav>
+        <a href="#home" data-nav-link>Home</a>
+        <a href="#research" data-nav-link>Research</a>
+        <a href="#updates" data-nav-link>Updates</a>
+        <a href="#teaching" data-nav-link>Experience</a>
+        <a href="#contact" data-nav-link>Contact</a>
+      </nav>
+    </div>
+    <div class="nav-progress" aria-hidden="true"><span data-scroll-progress></span></div>
+  </header>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="icon" href="assets/images/ui/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="css/styles.css" />
-    <link rel="stylesheet" href="css/responsive.css" />
-
-    <!-- Edit data/content.js whenever your portfolio information changes. -->
-    <script src="data/content.js" defer></script>
-    <script src="js/main.js" defer></script>
-  </head>
-
-  <body>
-    <a class="skip-link" href="#main-content">Skip to main content</a>
-
-    <header class="site-header" data-site-header>
-      <div class="nav-shell">
-        <a class="mobile-brand" href="#home" aria-label="Ovie Ohwoka, home">OO</a>
-
-        <button
-          class="menu-button"
-          type="button"
-          aria-label="Open navigation"
-          aria-expanded="false"
-          aria-controls="primary-navigation"
-          data-menu-button
-        >
-          <span></span>
-          <span></span>
-        </button>
-
-        <nav class="primary-nav" id="primary-navigation" aria-label="Primary" data-primary-nav>
-          <a href="#home" data-nav-link>Home</a>
-          <a href="#updates" data-nav-link>Updates</a>
-          <a href="#research" data-nav-link>Research &amp; Projects</a>
-          <a href="#teaching" data-nav-link>Teaching &amp; Experience</a>
-          <a
-            class="alternate-link"
-            href="https://www.linkedin.com/in/ovie-ohwoka-mnip-951429371/"
-            target="_blank"
-            rel="noreferrer"
-            data-linkedin-nav
-          >LinkedIn / CV</a>
-        </nav>
-      </div>
-    </header>
-
-    <main class="page-shell" id="main-content">
-      <section class="profile-section" id="home" aria-labelledby="profile-name">
-        <div class="profile-photo-wrap">
-          <img
-            class="profile-photo"
-            src="assets/images/profile/ovie-ohwoka.jpg"
-            alt="Portrait of Ovie Ohwoka"
-            width="460"
-            height="460"
-            data-profile-photo
-          />
-        </div>
-
+  <main id="main-content">
+    <section class="profile-section" id="home" aria-labelledby="profile-name">
+      <div class="map-pattern" aria-hidden="true"></div>
+      <div class="hero-inner">
         <div class="profile-content">
+          <p class="eyebrow">Physics · AI · Scientific computing</p>
           <h1 id="profile-name" data-profile-name>Ovie Ohwoka</h1>
           <p class="credentials" data-profile-credentials>MNIP</p>
-          <a class="email-link" href="mailto:ovieohwoka@gmail.com" data-email>
-            ovieohwoka at gmail dot com
-          </a>
           <p class="profile-role" data-profile-role></p>
           <div class="biography" data-biography></div>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#research">Explore my work <span aria-hidden="true">↗</span></a>
+            <a class="button button-light" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
           <div class="social-links" data-social-links></div>
         </div>
-      </section>
-
-      <section class="content-section" id="updates" aria-labelledby="updates-heading">
-        <h2 id="updates-heading">Updates</h2>
-        <div class="updates-list" data-updates-list></div>
-      </section>
-
-      <section class="content-section" id="research" aria-labelledby="research-heading">
-        <h2 id="research-heading">Research &amp; Projects</h2>
-        <div class="project-list" data-project-list></div>
-      </section>
-
-      <section
-        class="content-section"
-        id="writing"
-        aria-labelledby="writing-heading"
-        data-writing-section
-        hidden
-      >
-        <h2 id="writing-heading">Technical Writing</h2>
-        <div class="writing-list" data-writing-list></div>
-      </section>
-
-      <section class="content-section" id="teaching" aria-labelledby="teaching-heading">
-        <h2 id="teaching-heading">Teaching &amp; Experience</h2>
-        <div class="experience-list" data-experience-list></div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="footer-shell">
-        <p data-footer-note></p>
-        <p>© <span data-current-year></span> Ovie Ohwoka</p>
+        <div class="profile-photo-wrap">
+          <div class="portrait-disc" aria-hidden="true"></div>
+          <div class="portrait-frame">
+            <img class="profile-photo" src="assets/images/profile/ovie-ohwoka.jpg" alt="Portrait of Ovie Ohwoka" width="460" height="460" data-profile-photo />
+          </div>
+          <span class="portrait-caption">Curious by nature. Building with purpose.</span>
+        </div>
       </div>
-    </footer>
-  </body>
+    </section>
+
+    <div class="marquee" aria-label="Areas of focus">
+      <div class="marquee-track">
+        <span>PHYSICS</span><span>SCIENTIFIC MACHINE LEARNING</span><span>RESEARCH</span><span>AI FOR GOOD</span><span>TEACHING</span>
+        <span aria-hidden="true">PHYSICS</span><span aria-hidden="true">SCIENTIFIC MACHINE LEARNING</span><span aria-hidden="true">RESEARCH</span><span aria-hidden="true">AI FOR GOOD</span><span aria-hidden="true">TEACHING</span>
+      </div>
+    </div>
+
+    <section class="content-section research-section" id="research" aria-labelledby="research-heading">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">What I am building</p>
+          <h2 id="research-heading">Research &amp; Projects</h2>
+          <p>Exploring useful AI through rigorous research, careful engineering, and real world constraints.</p>
+        </div>
+        <div class="project-list" data-project-list></div>
+      </div>
+    </section>
+
+    <section class="content-section updates-section" id="updates" aria-labelledby="updates-heading">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">Along the way</p>
+          <h2 id="updates-heading">Latest updates</h2>
+        </div>
+        <div class="updates-list" data-updates-list></div>
+      </div>
+    </section>
+
+    <section class="content-section writing-section" id="writing" aria-labelledby="writing-heading" data-writing-section hidden>
+      <div class="section-inner">
+        <div class="section-heading"><p class="eyebrow">Ideas in writing</p><h2 id="writing-heading">Technical writing</h2></div>
+        <div class="writing-list" data-writing-list></div>
+      </div>
+    </section>
+
+    <section class="content-section experience-section" id="teaching" aria-labelledby="teaching-heading">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">Where I have been</p>
+          <h2 id="teaching-heading">Teaching &amp; Experience</h2>
+        </div>
+        <div class="experience-list" data-experience-list></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="section-inner">
+        <p class="eyebrow">Next stop</p>
+        <h2 id="contact-heading">Let's make something <em>meaningful.</em></h2>
+        <p>I am open to research collaborations, AI projects, and conversations about physics, scientific computing, and teaching.</p>
+        <a class="button button-dark" href="mailto:ovieohwoka@gmail.com" data-email>ovieohwoka at gmail dot com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <p data-footer-note></p>
+      <p>© <span data-current-year></span> Ovie Ohwoka</p>
+    </div>
+  </footer>
+</body>
 </html>
