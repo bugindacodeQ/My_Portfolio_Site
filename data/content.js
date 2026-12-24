@@ -81,6 +81,44 @@ window.PORTFOLIO_CONTENT = {
 
   projects: [
     {
+      title: "CardFrame — Video Card Tracking and Perspective Overlay",
+      image: "assets/images/research/cardframe.svg",
+      imageAlt: "Illustration of a tracked card with perspective corners and text overlay",
+      authors: ["Ovie Ohwoka"],
+      type: "Computer Vision Project",
+      year: "2026",
+      technologies: ["OpenCV", "FastAPI", "Next.js", "Perspective transforms"],
+      summary:
+        "CardFrame tracks a blank card through video and places browser-rendered text onto it using a perspective transform for each frame. The project includes local video processing, a browser timeline, and a sample-specific occlusion mask that hides text under a hand.",
+      links: [
+        {
+          label: "Code and Details",
+          url: "https://github.com/bugindacodeQ/CardFrame",
+        },
+      ],
+    },
+    {
+      title: "Germany Electricity Load Forecasting",
+      image: "assets/images/research/germany-load-forecast.png",
+      imageAlt: "Chart of actual and forecast German electricity load from the study",
+      authors: ["Ovie Ohwoka"],
+      type: "Applied Data Science Study",
+      year: "2026",
+      technologies: ["Python", "Gradient boosting", "Time-series validation", "Power BI"],
+      summary:
+        "A reproducible study of next-day hourly electricity demand in Germany using Open Power System Data. It compares statistical and machine-learning models with seasonal baselines; gradient boosting reached 1,468.7 MW pooled MAE across the reviewed 2017–2019 validation folds. The study does not claim a final untouched holdout.",
+      links: [
+        {
+          label: "Study and Results",
+          url: "https://github.com/bugindacodeQ/Germany-electricity-load-forecasting-study",
+        },
+        {
+          label: "Power BI Guide",
+          url: "https://github.com/bugindacodeQ/Germany-electricity-load-forecasting-study/blob/main/POWER_BI_GUIDE.md",
+        },
+      ],
+    },
+    {
       title: "DeepSentinel — AI-Powered Deepfake Image Detection",
       image: "assets/images/research/deepsentinel.png",
       imageAlt: "The DeepSentinel deepfake detection web interface",
@@ -146,6 +184,24 @@ window.PORTFOLIO_CONTENT = {
 
   experience: [
     {
+      period: "2026",
+      title: "Machine Learning Intern",
+      organisation: "FlyRank AI",
+      description:
+        "Building practical machine-learning skills through the FlyRank AI internship track, including work on applied search intelligence and model evaluation.",
+      type: "Internship",
+      url: "https://github.com/bugindacodeQ/flyrank-ml-internship",
+    },
+    {
+      period: "2022–2026",
+      title: "B.Sc. in Physics",
+      organisation: "Obafemi Awolowo University",
+      description:
+        "Completed undergraduate studies in Physics, strengthening the foundations for work across research, scientific computing, and machine learning.",
+      type: "Education",
+      url: "https://www.linkedin.com/in/ovie-ohwoka-mnip-951429371/",
+    },
+    {
       period: "Present",
       title: "Research Laboratory Assistant",
       organisation:
@@ -172,6 +228,49 @@ window.PORTFOLIO_CONTENT = {
         "Taught foundational Physics and Mathematics, translating abstract concepts into clear explanations and practical examples.",
       type: "Teaching",
       url: "",
+    },
+  ],
+
+  certifications: [
+    {
+      title: "Qiskit Global Summer School 2026 — Quantum Fundamentals",
+      issuer: "IBM",
+      date: "Aug 2026",
+    },
+    {
+      title: "AI Fluency: Framework & Foundations",
+      issuer: "Anthropic",
+      date: "Jul 2026",
+    },
+    {
+      title: "Claude Code 101",
+      issuer: "Anthropic",
+      date: "Jul 2026",
+    },
+    {
+      title: "Certificate of Attendance",
+      issuer: "UNESCO",
+      date: "",
+    },
+    {
+      title: "Certificate of Participation",
+      issuer: "Nigerian Institute of Physics",
+      date: "",
+    },
+    {
+      title: "Certificate of Participation",
+      issuer: "IBM",
+      date: "",
+    },
+    {
+      title: "Certificate of Presentation",
+      issuer: "Nigerian Institute of Physics",
+      date: "",
+    },
+    {
+      title: "Ordinary Member of the Institute of Physics",
+      issuer: "Nigerian Institute of Physics",
+      date: "",
     },
   ],
 

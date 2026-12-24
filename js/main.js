@@ -218,6 +218,29 @@
     });
   }
 
+  function renderCertifications() {
+    const list = select("[data-certifications-list]");
+    list.replaceChildren();
+
+    content.certifications.forEach((entry) => {
+      const article = document.createElement("article");
+      const issuer = document.createElement("p");
+      const title = document.createElement("h3");
+      const date = document.createElement("p");
+
+      article.className = "certification-item";
+      issuer.className = "certification-issuer";
+      date.className = "certification-date";
+      issuer.textContent = entry.issuer;
+      title.textContent = entry.title;
+      date.textContent = entry.date;
+      if (!entry.date) date.hidden = true;
+
+      article.append(issuer, title, date);
+      list.append(article);
+    });
+  }
+
   function setupNavigation() {
     const header = select("[data-site-header]");
     const menuButton = select("[data-menu-button]");
@@ -285,5 +308,6 @@
   renderProjects();
   renderWriting();
   renderExperience();
+  renderCertifications();
   setupNavigation();
 })();

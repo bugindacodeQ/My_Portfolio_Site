@@ -31,3 +31,11 @@
   .update-item { padding: 18px; }
   .footer-shell { flex-direction: column; }
 }
+
+@media (max-width: 960px) {
+  .certifications-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .certifications-list { grid-template-columns: 1fr; }
+  .certification-item { min-height: 0; }
+}

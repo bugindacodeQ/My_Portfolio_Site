@@ -12,7 +12,7 @@ data/content.js
 ```
 
 That file contains the biography, updates, projects, technical writing, and
-experience. Each section includes comments showing how to add another entry.
+experience, and certifications. Each section includes comments showing how to add another entry.
 Empty arrays are automatically hidden from the finished website.
 
 For a complete walkthrough and a copy-and-paste project template, see
